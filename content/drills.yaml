@@ -395,6 +395,7 @@ categories:
     title_zh: 7-11
     title_en: 7-11
     default_briefing: 1
+    diagram_file: diagrams/drill-19.svg
     diagram:
       a: null
       b: null
