@@ -113,3 +113,30 @@ sessions:
     duration: 30 分鐘
     rotations: 6
     briefing: 2
+- date: '2026-12-04'
+  label: cross dink, drop, reset, overhead
+  warmup:
+    duration: 10 分鐘
+    note: 兩兩一組熱身
+  rotation_note: 以下幾項，三人一組，兩人打一人休，輪三個組合
+  blocks:
+  - drill_id: 2
+    duration: 20 分鐘
+    rotations: 3
+    briefing: 1
+  - drill_id: 5
+    duration: 20 分鐘
+    rotations: 3
+    briefing: 1
+  - drill_id: 4
+    duration: 20 分鐘
+    rotations: 3
+    briefing: 1
+  - drill_id: 6
+    duration: 20 分鐘
+    rotations: 3
+    briefing: 1
+  - drill_id: 19
+    duration: 30 分鐘
+    rotations: 1
+    briefing: 1

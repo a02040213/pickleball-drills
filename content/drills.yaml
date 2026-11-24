@@ -159,6 +159,25 @@ categories:
     - 判斷何時適合 Drop、何時需要 Reset。
     - 練習移動中保持低重心與擊球平衡。
     summary: 一人站在底線，另一人在廚房線用 Drive、Drop、Speed Up 施加壓力，底線的人靠 Drop 或 Reset 逐步推進到廚房線，抵達後開始正式對打。
+  - id: 25
+    title_zh: 'Drop & Crash '
+    title_en: Drop & Crash
+    method:
+    - 兩人一組,一人站底線,另一人站網前或 kitchen 附近餵球
+    - 餵球者把球送到底線球員位置
+    - 底線球員用第三拍落球(Drop)軟軟吊進對面 kitchen
+    - 打完 Drop 不要停在原地,立刻跟著球的方向往前移動(Crash)
+    - 在過渡區(約中場)做 split step,拍子保持在身前、拍頭朝上
+    - 對面回球後,在過渡區處理來球(截擊、Reset 或進攻)
+    - 繼續往前推進,站上 kitchen 線後進入對打或打自由球
+    points:
+    - Drop 品質決定能不能往前:球太高或太深,對手就能進攻,你就推不上去
+    - 打完球馬上動,不要等球落地才起步
+    - 過渡區停下時一定要 split step,為下一拍做準備
+    - 拍子保持在身前、拍頭朝上,才能快速反應
+    - 目標是 Drop 之後保持進攻意圖,而不是被動退回底線
+    diagram_file: diagrams/drill-25.svg
+    summary: 底線球員以吊小球（Drop）化解壓力，並在攻防轉換中保持主動、隨即上網（Crash）
 - code: '03'
   title_zh: 截擊與快手
   title_en: Volley & Fast Hands
@@ -375,20 +394,24 @@ categories:
   - id: 19
     title_zh: 7-11
     title_en: 7-11
-    default_briefing: 2
+    default_briefing: 1
     diagram:
       a: null
       b: null
       ball: none
       move: none
     method:
-    - 依照 7-11 的既定比賽規則進行。
-    - 透過指定得分制度，練習在有限分數與壓力下完成攻防。
+    - 兩人對打，一人站在底線後（需 7 分獲勝），一人站在 Kitchen 線（需 11 分獲勝）。
+    - 由Kitchen方先開球，之後正常打完整個回合。
+    - 贏球得 1 分，底線方先到 7 分或 Kitchen 方先到 11 分即結束一局。
     points:
-    - 熟悉比賽節奏與得分壓力。
-    - 練習不同比分下的策略選擇。
+    - 底線方：吊球要有品質，耐心用 reset 與吊球推進上網，不要硬抽。
+    - Kitchen 方：保持穩定與耐心，等到高球再進攻，不貪快手。
+    - 在不對等比分的壓力下，仍要維持戰術選擇與穩定度。
+    - 記錄底線方勝率：偏低代表第三拍吊球與 reset 需要加強。
     note: 原始資料未附具體玩法規則，先保留名稱，避免誤植規則。
-    summary: 依照 7-11 計分賽制進行，練習在特定分數規則與壓力下的攻防應對。
+    summary: 不對等計分的對抗賽：底線方 7 分、Kitchen 方 11 分，練習第三拍吊球、reset 與壓力下的耐心。
+    default_rotations: 1
   - id: 20
     title_zh: Dingles
     title_en: Dingles
