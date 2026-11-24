@@ -114,7 +114,7 @@ sessions:
     rotations: 6
     briefing: 2
 - date: '2026-12-04'
-  label: cross dink, drop, reset, overhead
+  label: 前後場基本訓練
   warmup:
     duration: 10 分鐘
     note: 兩兩一組熱身
