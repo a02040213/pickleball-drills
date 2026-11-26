@@ -106,11 +106,11 @@ sessions:
     rotations: 3
     briefing: 1
   - drill_id: 6
-    duration: 20 分鐘
+    duration: 15 分鐘
     rotations: 3
     briefing: 1
   - drill_id: 26
-    duration: 15 分鐘
+    duration: 20 分鐘
     rotations: 2
     briefing: 1
   - drill_id: 18
