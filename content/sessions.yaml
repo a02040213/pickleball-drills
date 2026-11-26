@@ -94,12 +94,12 @@ sessions:
   rotation_note: 以下幾項，三人一組，兩人打一人休，輪三個組合
   blocks:
   - drill_id: 1
-    duration: 20 分鐘
+    duration: 15 分鐘
     rotations: 3
     briefing: 1
   - drill_id: 10
-    duration: 20 分鐘
-    rotations: 3
+    duration: 15 分鐘
+    rotations: 1
     briefing: 1
   - drill_id: 5
     duration: 20 分鐘
@@ -109,8 +109,12 @@ sessions:
     duration: 20 分鐘
     rotations: 3
     briefing: 1
+  - drill_id: 26
+    duration: 15 分鐘
+    rotations: 2
+    briefing: 1
   - drill_id: 18
-    duration: 30 分鐘
+    duration: 25 分鐘
     rotations: 6
     briefing: 2
 - date: '2026-12-04'

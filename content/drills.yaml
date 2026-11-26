@@ -505,6 +505,14 @@ categories:
     summary: 一邊由教練丟出高球，學員從廚房線發動攻擊
     default_rotations: 4
     default_briefing: 2
+  - id: 26
+    title_zh: 發球
+    title_en: serve
+    method: []
+    points: []
+    diagram_file: diagrams/drill-26.svg
+    default_rotations: 4
+    default_briefing: 1
 schedule:
   title: 建議的實際課表編排
   intro: 如果這份資料是要拿來安排雙人訓練，建議不要單純照技術分類練習，而是依照球員在比賽中的實際發展順序安排。
