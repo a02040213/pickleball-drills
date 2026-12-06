@@ -144,3 +144,30 @@ sessions:
     duration: 30 分鐘
     rotations: 1
     briefing: 1
+- date: '2026-12-11'
+  label: speed up, 後場轉換與實戰模擬
+  warmup:
+    duration: '10'
+    note: 兩兩一組熱身
+  rotation_note: 以下幾項，三人一組，兩人打一人休，輪三個組合
+  blocks:
+  - drill_id: 2
+    duration: 20 分鐘
+    rotations: 3
+    briefing: 1
+  - drill_id: 12
+    duration: 20 分鐘
+    rotations: 3
+    briefing: 1
+  - drill_id: 7
+    duration: 20 分鐘
+    rotations: 3
+    briefing: 1
+  - drill_id: 25
+    duration: 20 分鐘
+    rotations: 3
+    briefing: 1
+  - drill_id: 18
+    duration: 30 分鐘
+    rotations: 6
+    briefing: 2
