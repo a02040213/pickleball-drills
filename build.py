@@ -104,7 +104,7 @@ def render_export_text(session, drills_by_id, defaults):
             base_url = defaults.get("base_url")
             if base_url:
                 sections.append(f"課表詳細連結：{base_url.rstrip('/')}/schedule/{session.get('date', '')}.html")
-    sections.append(f"🔥 熱身 {warmup['duration']}：{warmup['note']}")
+    sections.append(f"🔥 熱身 {warmup['duration']} 分鐘：{warmup['note']}")
     if session.get("rotation_note"):
         sections.append(session["rotation_note"])
 

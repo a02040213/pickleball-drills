@@ -19,7 +19,7 @@ DEFAULTS = {"header": "🏓 匹克球課表", "footer": "有事請提前跟我�
 def make_session(**overrides):
     base = {
         "label": "11/6",
-        "warmup": {"duration": "10 分鐘", "note": "兩兩一組熱身"},
+        "warmup": {"duration": "10", "note": "兩兩一組熱身"},
         "rotation_note": "三人一組輪替",
         "blocks": [
             {"duration": "40 分鐘", "drill_id": 1},
